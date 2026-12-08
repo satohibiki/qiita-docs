@@ -5,9 +5,9 @@ tags:
   - ClaudeCode
   - tailscale
   - AIDD
-  - SDD
+  - sdd
 private: false
-updated_at: '2026-12-05T00:44:53+09:00'
+updated_at: '2026-12-08T09:56:36+09:00'
 id: 62babb36dfe1ace88a09
 organization_url_name: null
 slide: false
